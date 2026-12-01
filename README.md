@@ -9,7 +9,7 @@
 
 > 📦 2.1 GB Used in GitHub's Storage 
  > 
-> 🏆 1,916 Contributions in the Year 2026
+> 🏆 1,917 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -22,17 +22,17 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 42 mins       █████████████████████████   100.00 % 
+Other                    4 hrs 9 mins        █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Deepseek                 4 hrs 42 mins       █████████████████████████   100.00 % 
+Deepseek                 4 hrs 9 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-whitepaper-english       2 hrs 22 mins       █████████████░░░░░░░░░░░░   50.47 % 
-ft_userdata              2 hrs 20 mins       ████████████░░░░░░░░░░░░░   49.53 % 
+ft_userdata              2 hrs 17 mins       ██████████████░░░░░░░░░░░   54.96 % 
+whitepaper-english       1 hrs 52 mins       ███████████░░░░░░░░░░░░░░   45.04 % 
 
 💻 Operating System: 
-Windows                  4 hrs 42 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 9 mins        █████████████████████████   100.00 % 
 ```
 
 🏆 **AI Coding All Time** 
@@ -76,7 +76,7 @@ PowerShell               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 15:31:06 UTC
+ Last Updated on 01/12/2026 08:38:14 UTC
 <!--END_SECTION:waka-->
 
 <picture>
