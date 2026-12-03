@@ -658,11 +658,11 @@
   "tokens_out": 268319
  },
  "2026-10-18": {
-  "sessions": 17,
-  "active_seconds": 150310,
-  "added": 79124,
-  "tokens_in": 1424152641,
-  "tokens_out": 6004525
+  "sessions": 18,
+  "active_seconds": 274192,
+  "added": 140393,
+  "tokens_in": 2659892261,
+  "tokens_out": 10976493
  },
  "2026-10-19": {
   "sessions": 1,
@@ -763,11 +763,11 @@
   "tokens_out": 23983
  },
  "2026-11-02": {
-  "sessions": 52,
-  "active_seconds": 55329,
-  "added": 11506,
-  "tokens_in": 180280262,
-  "tokens_out": 816438
+  "sessions": 55,
+  "active_seconds": 88621,
+  "added": 23012,
+  "tokens_in": 337121157,
+  "tokens_out": 1600036
  },
  "2026-11-03": {
   "sessions": 4,
@@ -777,59 +777,66 @@
   "tokens_out": 0
  },
  "2026-11-04": {
-  "sessions": 13,
-  "active_seconds": 58565,
-  "added": 11589,
-  "tokens_in": 327743833,
-  "tokens_out": 943258
+  "sessions": 16,
+  "active_seconds": 111988,
+  "added": 21454,
+  "tokens_in": 646557828,
+  "tokens_out": 1828454
  },
  "2026-11-05": {
-  "sessions": 1,
-  "active_seconds": 1324,
+  "sessions": 2,
+  "active_seconds": 2648,
   "added": 0,
-  "tokens_in": 7327705,
-  "tokens_out": 20595
+  "tokens_in": 14655410,
+  "tokens_out": 41190
  },
  "2026-11-06": {
-  "sessions": 3,
-  "active_seconds": 34668,
-  "added": 3844,
-  "tokens_in": 148255221,
-  "tokens_out": 435266
+  "sessions": 6,
+  "active_seconds": 69336,
+  "added": 7688,
+  "tokens_in": 296510442,
+  "tokens_out": 870532
  },
  "2026-11-07": {
-  "sessions": 1,
-  "active_seconds": 10336,
-  "added": 1481,
-  "tokens_in": 78997074,
-  "tokens_out": 157741
+  "sessions": 2,
+  "active_seconds": 34847,
+  "added": 35314,
+  "tokens_in": 219353309,
+  "tokens_out": 694640
  },
  "2026-11-09": {
-  "sessions": 4,
-  "active_seconds": 2359,
-  "added": 755,
-  "tokens_in": 5816664,
-  "tokens_out": 56675
+  "sessions": 8,
+  "active_seconds": 4718,
+  "added": 1510,
+  "tokens_in": 11633328,
+  "tokens_out": 113350
  },
  "2026-11-11": {
-  "sessions": 1,
-  "active_seconds": 5271,
+  "sessions": 2,
+  "active_seconds": 10743,
   "added": 0,
-  "tokens_in": 1721209,
-  "tokens_out": 15574
+  "tokens_in": 3622771,
+  "tokens_out": 32729
  },
  "2026-11-12": {
-  "sessions": 67,
-  "active_seconds": 14259,
+  "sessions": 134,
+  "active_seconds": 28518,
   "added": 0,
-  "tokens_in": 2823726,
-  "tokens_out": 225302
+  "tokens_in": 5647452,
+  "tokens_out": 450604
  },
  "2026-11-13": {
-  "sessions": 1,
-  "active_seconds": 72,
+  "sessions": 2,
+  "active_seconds": 144,
   "added": 0,
-  "tokens_in": 157132,
-  "tokens_out": 1350
+  "tokens_in": 314264,
+  "tokens_out": 2700
+ },
+ "2026-12-03": {
+  "sessions": 1,
+  "active_seconds": 117,
+  "added": 0,
+  "tokens_in": 0,
+  "tokens_out": 0
  }
 }
