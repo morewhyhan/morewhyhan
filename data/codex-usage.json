@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03T15:30:41.909610+00:00",
+  "generated_at": "2026-12-05T15:30:57.954734+00:00",
   "all": {
-    "sessions": 1156,
+    "sessions": 1242,
     "prompts": 0,
     "avg_prompt_chars": 0,
-    "added": 727442,
-    "removed": 70614,
+    "added": 848514,
+    "removed": 77923,
     "models": [
       {
         "name": "gpt-5.6-luna",
-        "lines": 216340
+        "lines": 307122
       },
       {
         "name": "gpt-5.6-sol",
@@ -17,18 +17,18 @@
       },
       {
         "name": "gpt-6.1-sol",
-        "lines": 113676
+        "lines": 137417
       },
       {
         "name": "gpt-6-astra",
-        "lines": 25299
+        "lines": 26769
       }
     ],
     "tokens": {
-      "in": 18145050114,
-      "out": 68160657
+      "in": 20163082869,
+      "out": 76094661
     },
-    "active_seconds": 3903301
+    "active_seconds": 3914079
   },
   "week": {
     "sessions": 0,
@@ -41,6 +41,6 @@
       "in": 0,
       "out": 0
     },
-    "active_seconds": 0
+    "active_seconds": 117
   }
 }
