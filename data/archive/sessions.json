@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T15:30:39.805Z",
+ "generated_at": "2026-12-07T15:30:20.519Z",
  "sessions": [
   {
    "file": "rollout-2026-06-09T18-15-41-019eabe1-6812-7b70-ba59-7716a79ed3fd.jsonl.zst",
@@ -34315,11 +34315,34 @@
     "out": 0
    },
    "models": {}
+  },
+  {
+   "file": "rollout-2026-12-07T08-51-04-01a24dfb-862d-76c2-9f96-fcd1c2170d63.jsonl",
+   "origin": "live",
+   "size": 179097,
+   "sha256": "7a181bbcaf8672ab25d0c5118c649c89637c2c3e94da79ed22c0e12a138b179d",
+   "events": 16,
+   "start": "2026-12-07T00:51:04.640Z",
+   "end": "2026-12-07T00:52:15.784Z",
+   "active_seconds": 71,
+   "intervals": [
+    [
+     1796604664,
+     1796604735
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 0,
+    "out": 0
+   },
+   "models": {}
   }
  ],
  "totals": {
-  "sessions": 1242,
-  "active_seconds": 5766702,
+  "sessions": 1243,
+  "active_seconds": 5766773,
   "added": 848514,
   "removed": 77923,
   "tokens_in": 20163082869,
