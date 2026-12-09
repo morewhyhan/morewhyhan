@@ -22,18 +22,17 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    9 hrs 4 mins        █████████████████████████   100.00 % 
+Other                    8 hrs 47 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Deepseek                 9 hrs 4 mins        █████████████████████████   100.00 % 
+Deepseek                 8 hrs 47 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-ft_userdata              8 hrs 40 mins       ████████████████████████░   95.58 % 
-whitepaper-english       17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
-white-paper-grammar      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
+ft_userdata              8 hrs 40 mins       █████████████████████████   98.69 % 
+white-paper-grammar      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
 
 💻 Operating System: 
-Windows                  9 hrs 4 mins        █████████████████████████   100.00 % 
+Windows                  8 hrs 47 mins       █████████████████████████   100.00 % 
 ```
 
 🏆 **AI Coding All Time** 
@@ -77,7 +76,7 @@ PowerShell               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 15:31:27 UTC
+ Last Updated on 09/12/2026 03:52:01 UTC
 <!--END_SECTION:waka-->
 
 <picture>
