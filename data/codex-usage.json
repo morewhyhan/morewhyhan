@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:30:09.767982+00:00",
+  "generated_at": "2026-12-10T15:30:06.026984+00:00",
   "all": {
     "sessions": 1243,
     "prompts": 0,
@@ -41,6 +41,6 @@
       "in": 0,
       "out": 0
     },
-    "active_seconds": 188
+    "active_seconds": 71
   }
 }
