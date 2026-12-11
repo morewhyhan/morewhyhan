@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:30:04.011125+00:00",
+ "generated_at": "2026-12-11T15:30:02.903118+00:00",
  "sessions": [
   {
    "file": "session-54e846f3-9b3c-40cd-a7bf-6714a631c3d4",
@@ -5772,13 +5772,127 @@
    "models": {
     "deepseek-flash": 1
    }
+  },
+  {
+   "file": "session-2786a572-bfec-4b3a-bec8-d0010b027483",
+   "path": "--D-~4E13~5347~672C~82F1~8BED~9898~578B~7814~7A76--/session-2786a572-bfec-4b3a-bec8-d0010b027483/session.v4.jsonl.zstd",
+   "size": 916256,
+   "sha256": "60dd63a89543cbc357101580585d1f5e03a5a36712d8002f596795742308a535",
+   "events": 598,
+   "prompts": 9,
+   "start": "2026-12-11T13:04:35.391000+00:00",
+   "end": "2026-12-11T13:31:34.540000+00:00",
+   "active_seconds": 1619,
+   "intervals": [
+    [
+     1796994275,
+     1796995894
+    ]
+   ],
+   "tokens": {
+    "in": 209151,
+    "out": 153693
+   },
+   "models": {
+    "deepseek-flash": 1
+   }
+  },
+  {
+   "file": "session-957532e1-37d9-4899-8e31-89f84fa46641",
+   "path": "--C-Users-why-Desktop-2027~5E74~4E13~5347~672C~8BA1~5212--/session-957532e1-37d9-4899-8e31-89f84fa46641/session.v4.jsonl.zstd",
+   "size": 356,
+   "sha256": "5f0b8b95ee61cb480f8d370c0f50dd69bebcc094bf4b4e884f5ad182cdab152c",
+   "events": 3,
+   "prompts": 0,
+   "start": "2026-12-11T13:32:11.859000+00:00",
+   "end": "2026-12-11T13:32:11.860000+00:00",
+   "active_seconds": 0,
+   "intervals": [
+    [
+     1796995931,
+     1796995931
+    ]
+   ],
+   "tokens": {
+    "in": 0,
+    "out": 0
+   },
+   "models": {}
+  },
+  {
+   "file": "session-2b3c4241-63a5-4afc-ad77-4c0a145680fd",
+   "path": "--C-Users-why-Desktop-2027~5E74~4E13~5347~672C~8BA1~5212--/session-2b3c4241-63a5-4afc-ad77-4c0a145680fd/session.v4.jsonl.zstd",
+   "size": 352,
+   "sha256": "889e0491ac6f7eef73f600afc29840abb0e32e7336924fabd3bf1881a22991de",
+   "events": 3,
+   "prompts": 0,
+   "start": "2026-12-11T13:34:36.973000+00:00",
+   "end": "2026-12-11T13:34:36.973000+00:00",
+   "active_seconds": 0,
+   "intervals": [
+    [
+     1796996076,
+     1796996076
+    ]
+   ],
+   "tokens": {
+    "in": 0,
+    "out": 0
+   },
+   "models": {}
+  },
+  {
+   "file": "session-3189c9ec-89dd-4251-8218-28bbd96d66b4",
+   "path": "--C-Users-why-Desktop-2027~5E74~4E13~5347~672C~8BA1~5212--/session-3189c9ec-89dd-4251-8218-28bbd96d66b4/session.v4.jsonl.zstd",
+   "size": 353,
+   "sha256": "401800fd3def63dc163362bc06aca044fca14fad015ff99d0854d8690efa79b3",
+   "events": 3,
+   "prompts": 0,
+   "start": "2026-12-11T13:36:02.865000+00:00",
+   "end": "2026-12-11T13:36:02.865000+00:00",
+   "active_seconds": 0,
+   "intervals": [
+    [
+     1796996162,
+     1796996162
+    ]
+   ],
+   "tokens": {
+    "in": 0,
+    "out": 0
+   },
+   "models": {}
+  },
+  {
+   "file": "session-de050501-159b-4fc4-8be9-4dca4a4478ec",
+   "path": "--C-Users-why-Desktop-2027~5E74~4E13~5347~672C~8BA1~5212--/session-de050501-159b-4fc4-8be9-4dca4a4478ec/session.v4.jsonl.zstd",
+   "size": 757023,
+   "sha256": "52f469325e68b4f319493a0342d80b04af26b546da008ec06f4d558832a13f07",
+   "events": 392,
+   "prompts": 7,
+   "start": "2026-12-11T13:56:25.281000+00:00",
+   "end": "2026-12-11T14:10:21.557000+00:00",
+   "active_seconds": 836,
+   "intervals": [
+    [
+     1796997385,
+     1796998221
+    ]
+   ],
+   "tokens": {
+    "in": 125793,
+    "out": 86330
+   },
+   "models": {
+    "deepseek-flash": 1
+   }
   }
  ],
  "totals": {
-  "sessions": 216,
-  "prompts": 7383,
-  "active_seconds": 745989,
-  "tokens_in": 43813424,
-  "tokens_out": 29259002
+  "sessions": 221,
+  "prompts": 7399,
+  "active_seconds": 748444,
+  "tokens_in": 44148368,
+  "tokens_out": 29499025
  }
 }

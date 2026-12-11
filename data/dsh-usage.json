@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T15:30:06.026984+00:00",
-  "sessions": 216,
-  "prompts": 7383,
+  "generated_at": "2026-12-11T15:30:07.733857+00:00",
+  "sessions": 221,
+  "prompts": 7399,
   "tokens": {
-    "in": 43813424,
-    "out": 29259002
+    "in": 44148368,
+    "out": 29499025
   },
-  "active_seconds": 546187,
-  "week_active_seconds": 0,
+  "active_seconds": 548642,
+  "week_active_seconds": 2455,
   "models": {}
 }
