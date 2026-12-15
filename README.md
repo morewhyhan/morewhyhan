@@ -9,11 +9,11 @@
 
 > 📦 2.1 GB Used in GitHub's Storage 
  > 
-> 🏆 1,950 Contributions in the Year 2026
+> 🏆 1,951 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 22 Public Repositories 
+> 📜 20 Public Repositories 
  > 
 
 📊 **This Week I Spent My Time On** 
@@ -22,18 +22,18 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    3 hrs 48 mins       █████████████████████████   100.00 % 
+Other                    39 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Deepseek                 3 hrs 48 mins       █████████████████████████   100.00 % 
+Deepseek                 39 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-ft_userdata              3 hrs 11 mins       █████████████████████░░░░   83.73 % 
-english-exam-patterns    23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
-2027年专升本计划         13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
+english-exam-patterns    23 mins             ███████████████░░░░░░░░░░   59.26 % 
+2027年专升本计划         13 mins             █████████░░░░░░░░░░░░░░░░   34.48 % 
+ft_userdata              2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
 
 💻 Operating System: 
-Windows                  3 hrs 48 mins       █████████████████████████   100.00 % 
+Windows                  39 mins             █████████████████████████   100.00 % 
 ```
 
 🏆 **AI Coding All Time** 
@@ -67,17 +67,17 @@ gpt-6-astra              26,769 lines        █░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               9 repos             ████████████░░░░░░░░░░░░░   47.37 % 
-Python                   5 repos             ███████░░░░░░░░░░░░░░░░░░   26.32 % 
-JavaScript               2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
-HTML                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-PowerShell               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+TypeScript               9 repos             █████████████░░░░░░░░░░░░   52.94 % 
+Python                   3 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
+JavaScript               2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
+HTML                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+PowerShell               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
 ```
 
 
 
 
- Last Updated on 14/12/2026 08:06:48 UTC
+ Last Updated on 15/12/2026 14:16:08 UTC
 <!--END_SECTION:waka-->
 
 <picture>
