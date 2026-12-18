@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:30:02.903118+00:00",
+ "generated_at": "2026-12-18T15:30:04.617988+00:00",
  "sessions": [
   {
    "file": "session-54e846f3-9b3c-40cd-a7bf-6714a631c3d4",
@@ -5886,13 +5886,59 @@
    "models": {
     "deepseek-flash": 1
    }
+  },
+  {
+   "file": "session-356aef29-caad-406e-ba85-13abd31d642f",
+   "path": "--C-Users-why-Desktop-ft_userdata--/session-356aef29-caad-406e-ba85-13abd31d642f/session.v4.jsonl.zstd",
+   "size": 326,
+   "sha256": "232f55ac9c2bdecca06226af9ce9ee8ab92800f21c61bc226b00f0188f2cbdfb",
+   "events": 3,
+   "prompts": 0,
+   "start": "2026-12-15T01:52:20.745000+00:00",
+   "end": "2026-12-15T01:52:20.746000+00:00",
+   "active_seconds": 0,
+   "intervals": [
+    [
+     1797299540,
+     1797299540
+    ]
+   ],
+   "tokens": {
+    "in": 0,
+    "out": 0
+   },
+   "models": {}
+  },
+  {
+   "file": "session-2d503379-69cb-4f98-9cd9-3f7cca288f5a",
+   "path": "--C-Users-why-Desktop-ft_userdata--/session-2d503379-69cb-4f98-9cd9-3f7cca288f5a/session.v4.jsonl.zstd",
+   "size": 469958,
+   "sha256": "b819638b2882a53ed845350369e98577b6d77049d7614f02a035fba79bfa626c",
+   "events": 783,
+   "prompts": 10,
+   "start": "2026-12-17T11:23:35.022000+00:00",
+   "end": "2026-12-17T11:42:59.179000+00:00",
+   "active_seconds": 1164,
+   "intervals": [
+    [
+     1797506615,
+     1797507779
+    ]
+   ],
+   "tokens": {
+    "in": 119227,
+    "out": 38124
+   },
+   "models": {
+    "deepseek-flash": 1
+   }
   }
  ],
  "totals": {
-  "sessions": 221,
-  "prompts": 7399,
-  "active_seconds": 748444,
-  "tokens_in": 44148368,
-  "tokens_out": 29499025
+  "sessions": 223,
+  "prompts": 7409,
+  "active_seconds": 749608,
+  "tokens_in": 44267595,
+  "tokens_out": 29537149
  }
 }
