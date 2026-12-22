@@ -9,7 +9,7 @@
 
 > 📦 2.1 GB Used in GitHub's Storage 
  > 
-> 🏆 1,959 Contributions in the Year 2026
+> 🏆 1,960 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -22,18 +22,22 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    11 hrs 35 mins      █████████████████████████   100.00 % 
+Other                    14 hrs 39 mins      █████████████████████░░░░   82.29 % 
+Markdown                 3 hrs 6 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
+CSV                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 🔥 Editors: 
-Deepseek                 11 hrs 35 mins      █████████████████████████   100.00 % 
+Deepseek                 14 hrs 39 mins      █████████████████████░░░░   82.29 % 
+Codex Vscode             3 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.71 % 
 
 🐱‍💻 Projects: 
-ft_userdata              9 hrs 25 mins       ████████████████████░░░░░   81.20 % 
-english-exam-patterns    2 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   18.37 % 
-whitepaper-english       3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
+ft_userdata              9 hrs 27 mins       █████████████░░░░░░░░░░░░   53.07 % 
+english-exam-patterns    5 hrs 9 mins        ███████░░░░░░░░░░░░░░░░░░   28.94 % 
+c-pdf-ai-markdown-ocr-pdf3 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.71 % 
+whitepaper-english       3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
 
 💻 Operating System: 
-Windows                  11 hrs 35 mins      █████████████████████████   100.00 % 
+Windows                  17 hrs 48 mins      █████████████████████████   100.00 % 
 ```
 
 🏆 **AI Coding All Time** 
@@ -47,7 +51,7 @@ Windows                  11 hrs 35 mins      ███████████�
 
 💵 ¥3,700 Estimated AI Cost
 
-🧠 1520 AI Sessions, 8037 AI Prompts
+🧠 1520 AI Sessions, 8102 AI Prompts
 
 🧩 Assistants:
 OpenAI Codex             1087 hrs 16 mins    ██████████████████████░░░   87.63 % 
@@ -77,7 +81,7 @@ PowerShell               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 00:55:52 UTC
+ Last Updated on 22/12/2026 23:25:39 UTC
 <!--END_SECTION:waka-->
 
 <picture>
