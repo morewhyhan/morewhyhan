@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:30:53.100Z",
+ "generated_at": "2026-12-23T15:31:25.327Z",
  "sessions": [
   {
    "file": "rollout-2026-06-09T18-15-41-019eabe1-6812-7b70-ba59-7716a79ed3fd.jsonl.zst",
@@ -34317,10 +34317,56 @@
    "models": {}
   },
   {
+   "file": "rollout-2026-12-03T16-32-46-01a23b08-dcce-7c33-b3c7-d30f2d5c8b97.jsonl.zst",
+   "origin": "live",
+   "size": 47139,
+   "sha256": "b4c920dbf8737d2a477b0a44257f61fb5b0f9e6537c467eb120ba564defc8177",
+   "events": 16,
+   "start": "2026-12-03T08:32:46.616Z",
+   "end": "2026-12-03T08:34:43.628Z",
+   "active_seconds": 117,
+   "intervals": [
+    [
+     1796286766,
+     1796286883
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 0,
+    "out": 0
+   },
+   "models": {}
+  },
+  {
    "file": "rollout-2026-12-07T08-51-04-01a24dfb-862d-76c2-9f96-fcd1c2170d63.jsonl",
    "origin": "live",
    "size": 179097,
    "sha256": "7a181bbcaf8672ab25d0c5118c649c89637c2c3e94da79ed22c0e12a138b179d",
+   "events": 16,
+   "start": "2026-12-07T00:51:04.640Z",
+   "end": "2026-12-07T00:52:15.784Z",
+   "active_seconds": 71,
+   "intervals": [
+    [
+     1796604664,
+     1796604735
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 0,
+    "out": 0
+   },
+   "models": {}
+  },
+  {
+   "file": "rollout-2026-12-07T08-51-04-01a24dfb-862d-76c2-9f96-fcd1c2170d63.jsonl.zst",
+   "origin": "live",
+   "size": 46226,
+   "sha256": "4d4f6edd4c87c787d836f698564c3d6024048889b2a3f403034c7756bd140839",
    "events": 16,
    "start": "2026-12-07T00:51:04.640Z",
    "end": "2026-12-07T00:52:15.784Z",
@@ -34361,14 +34407,1042 @@
     "out": 0
    },
    "models": {}
+  },
+  {
+   "file": "rollout-2026-12-13T09-09-13-01a26cf2-5535-7443-bb59-dafb3966a241.jsonl.zst",
+   "origin": "live",
+   "size": 30276,
+   "sha256": "cb6e64749fed5e5b9c0eef12a2ace9f6993ef5a76063ee8a4635668033496c55",
+   "events": 17,
+   "start": "2026-12-13T01:09:14.212Z",
+   "end": "2026-12-13T01:09:31.153Z",
+   "active_seconds": 17,
+   "intervals": [
+    [
+     1797124154,
+     1797124171
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 0,
+    "out": 0
+   },
+   "models": {}
+  },
+  {
+   "file": "rollout-2026-12-22T10-42-35-01a29ba1-0457-7432-bdf5-ed35d20c53e0.jsonl",
+   "origin": "live",
+   "size": 63641,
+   "sha256": "507c53de30e0b049bfb6bd9d7249c71e199fb7d6d416a215c42e24d0d2045160",
+   "events": 11,
+   "start": "2026-12-22T02:42:35.759Z",
+   "end": "2026-12-22T02:44:38.626Z",
+   "active_seconds": 123,
+   "intervals": [
+    [
+     1797907355,
+     1797907478
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 0,
+    "out": 0
+   },
+   "models": {}
+  },
+  {
+   "file": "rollout-2026-12-22T10-42-31-01a29ba1-0457-7432-bdf5-ed43bae0711d.jsonl",
+   "origin": "live",
+   "size": 15599617,
+   "sha256": "eaa2f5a6e574e1e4d9e78b6c561e0968840ee5b2a99b3a7987ded402c7190337",
+   "events": 1983,
+   "start": "2026-12-22T02:42:47.730Z",
+   "end": "2026-12-22T05:54:56.272Z",
+   "active_seconds": 11529,
+   "intervals": [
+    [
+     1797907367,
+     1797918896
+    ]
+   ],
+   "added": 2054,
+   "removed": 52,
+   "tokens": {
+    "in": 22427512,
+    "out": 95756
+   },
+   "models": {
+    "gpt-5.6-luna": 2054
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T11-30-04-01a29bcc-90f3-7b00-b8b7-7675c4c6119a.jsonl",
+   "origin": "live",
+   "size": 1578913,
+   "sha256": "127d5f3f0dfea05e9fbce4bc06adb77069200e47420e732590389954e6565c11",
+   "events": 256,
+   "start": "2026-12-22T03:30:04.925Z",
+   "end": "2026-12-22T03:46:32.313Z",
+   "active_seconds": 988,
+   "intervals": [
+    [
+     1797910204,
+     1797911192
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 1958085,
+    "out": 8382
+   },
+   "models": {}
+  },
+  {
+   "file": "rollout-2026-12-22T11-30-06-01a29bcc-97b3-7b93-8df9-c3c50814c636.jsonl",
+   "origin": "live",
+   "size": 6372982,
+   "sha256": "2c32b86be379b233d672618013cafbce07d3e3c7db5861faeace619030084fd9",
+   "events": 287,
+   "start": "2026-12-22T03:30:06.484Z",
+   "end": "2026-12-22T03:49:46.539Z",
+   "active_seconds": 1180,
+   "intervals": [
+    [
+     1797910206,
+     1797911386
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 2306867,
+    "out": 23404
+   },
+   "models": {}
+  },
+  {
+   "file": "rollout-2026-12-22T11-30-07-01a29bcc-9da6-7352-b9c7-fda52a90ea16.jsonl",
+   "origin": "live",
+   "size": 2639572,
+   "sha256": "bb572f077a984b77e7d4c5f7e203fc17ed16eae68c62b8581dea66ac76a4f1fe",
+   "events": 399,
+   "start": "2026-12-22T03:30:08.012Z",
+   "end": "2026-12-22T03:56:33.699Z",
+   "active_seconds": 1585,
+   "intervals": [
+    [
+     1797910208,
+     1797911793
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 3355486,
+    "out": 9099
+   },
+   "models": {}
+  },
+  {
+   "file": "rollout-2026-12-22T12-10-10-01a29bf1-46e4-7c71-8fdc-e1e657a8d3b0.jsonl",
+   "origin": "live",
+   "size": 4665082,
+   "sha256": "42d7b95d909247511412681b30e420e3183cbc3555ea8f289500b9984a7ab48f",
+   "events": 57,
+   "start": "2026-12-22T04:10:10.753Z",
+   "end": "2026-12-22T04:17:08.247Z",
+   "active_seconds": 418,
+   "intervals": [
+    [
+     1797912610,
+     1797913028
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 100793,
+    "out": 14368
+   },
+   "models": {}
+  },
+  {
+   "file": "rollout-2026-12-22T12-10-12-01a29bf1-4d77-7ca2-ba4c-35974f0673e3.jsonl",
+   "origin": "live",
+   "size": 4423292,
+   "sha256": "9882f9316b5dc6ac62dc75631dbffe6d4d47f9d977845fb173cdb0fe498346a0",
+   "events": 65,
+   "start": "2026-12-22T04:10:12.364Z",
+   "end": "2026-12-22T04:17:03.753Z",
+   "active_seconds": 411,
+   "intervals": [
+    [
+     1797912612,
+     1797913023
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 100763,
+    "out": 14423
+   },
+   "models": {}
+  },
+  {
+   "file": "rollout-2026-12-22T12-14-47-01a29bf5-7f70-7750-9511-a4e20814ae44.jsonl",
+   "origin": "live",
+   "size": 4532963,
+   "sha256": "9a596371a79499d6f50a818665e8ca8d95ccd13c9f07dc607a8f5ca5058d3d16",
+   "events": 24,
+   "start": "2026-12-22T04:14:47.362Z",
+   "end": "2026-12-22T04:17:33.756Z",
+   "active_seconds": 166,
+   "intervals": [
+    [
+     1797912887,
+     1797913053
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 0,
+    "out": 0
+   },
+   "models": {}
+  },
+  {
+   "file": "rollout-2026-12-22T12-21-00-01a29bfb-32d9-7713-95fc-efb18313b8be.jsonl",
+   "origin": "live",
+   "size": 7512601,
+   "sha256": "8ee9b37e04a4fd5ddbb58d70606aeb66b2a9a7f98f47547ad48420ffbec29eb8",
+   "events": 129,
+   "start": "2026-12-22T04:21:00.842Z",
+   "end": "2026-12-22T04:35:57.576Z",
+   "active_seconds": 897,
+   "intervals": [
+    [
+     1797913260,
+     1797914157
+    ]
+   ],
+   "added": 548,
+   "removed": 0,
+   "tokens": {
+    "in": 648422,
+    "out": 25364
+   },
+   "models": {
+    "gpt-5.6-luna": 548
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T12-21-01-01a29bfb-3551-7941-82c4-039763831c66.jsonl",
+   "origin": "live",
+   "size": 7176801,
+   "sha256": "af89305bb32e4b22359eae3b9a91054eb635ad275c82e7d802a0bf9574bdc440",
+   "events": 127,
+   "start": "2026-12-22T04:21:01.433Z",
+   "end": "2026-12-22T04:36:01.887Z",
+   "active_seconds": 900,
+   "intervals": [
+    [
+     1797913261,
+     1797914161
+    ]
+   ],
+   "added": 561,
+   "removed": 0,
+   "tokens": {
+    "in": 627521,
+    "out": 24245
+   },
+   "models": {
+    "gpt-5.6-luna": 561
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T12-22-11-01a29bfc-4738-7163-8cdb-27f11159069b.jsonl",
+   "origin": "live",
+   "size": 6071422,
+   "sha256": "99ff343b7ba1ba33b8b8fdbeb12bc370c97a8ebc7ec413dfa828a9a094f10abd",
+   "events": 75,
+   "start": "2026-12-22T04:22:11.605Z",
+   "end": "2026-12-22T04:37:00.672Z",
+   "active_seconds": 889,
+   "intervals": [
+    [
+     1797913331,
+     1797914220
+    ]
+   ],
+   "added": 517,
+   "removed": 0,
+   "tokens": {
+    "in": 175220,
+    "out": 13098
+   },
+   "models": {
+    "gpt-5.6-luna": 517
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T12-22-12-01a29bfc-49b8-7d13-8033-fac751481dbd.jsonl",
+   "origin": "live",
+   "size": 5927207,
+   "sha256": "787fe1ffa955b059a25ea1d711e10b3fa72715ea50ee64ef511f21a539c619b0",
+   "events": 83,
+   "start": "2026-12-22T04:22:12.184Z",
+   "end": "2026-12-22T04:42:40.408Z",
+   "active_seconds": 1228,
+   "intervals": [
+    [
+     1797913332,
+     1797914560
+    ]
+   ],
+   "added": 646,
+   "removed": 0,
+   "tokens": {
+    "in": 285857,
+    "out": 13912
+   },
+   "models": {
+    "gpt-5.6-luna": 646
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T12-22-12-01a29bfc-4bee-77a3-8ef4-78b7e93f7dee.jsonl",
+   "origin": "live",
+   "size": 7111260,
+   "sha256": "a4973ce6c3246c894bb0e324b6082f854bb8db52c2197e9d702c9493c6a1edb2",
+   "events": 76,
+   "start": "2026-12-22T04:22:12.751Z",
+   "end": "2026-12-22T04:36:07.410Z",
+   "active_seconds": 835,
+   "intervals": [
+    [
+     1797913332,
+     1797914167
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 260837,
+    "out": 13081
+   },
+   "models": {}
+  },
+  {
+   "file": "rollout-2026-12-22T12-44-52-01a29c11-0add-7512-9b75-77f19d03dde4.jsonl",
+   "origin": "live",
+   "size": 8733587,
+   "sha256": "efbd9faca3e2fdd31d051fa520d10d254e4d7efe6e84211ef357deddbf913ddd",
+   "events": 56,
+   "start": "2026-12-22T04:44:52.386Z",
+   "end": "2026-12-22T04:55:16.042Z",
+   "active_seconds": 624,
+   "intervals": [
+    [
+     1797914692,
+     1797915316
+    ]
+   ],
+   "added": 457,
+   "removed": 0,
+   "tokens": {
+    "in": 264604,
+    "out": 13499
+   },
+   "models": {
+    "gpt-5.6-luna": 457
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T12-44-52-01a29c11-0d4f-71b2-9cdf-4ff5756b6387.jsonl",
+   "origin": "live",
+   "size": 5324344,
+   "sha256": "b08937040ddb261d481a9809563c5e9a8026fc9e1482a55d8b195074638caa30",
+   "events": 66,
+   "start": "2026-12-22T04:44:52.974Z",
+   "end": "2026-12-22T04:55:50.547Z",
+   "active_seconds": 658,
+   "intervals": [
+    [
+     1797914692,
+     1797915350
+    ]
+   ],
+   "added": 563,
+   "removed": 0,
+   "tokens": {
+    "in": 265330,
+    "out": 14644
+   },
+   "models": {
+    "gpt-5.6-luna": 563
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T12-44-53-01a29c11-0fa3-73b2-9424-d614457a2fec.jsonl",
+   "origin": "live",
+   "size": 4893499,
+   "sha256": "09c61c4f09fb71a254cb3e67260dafaaabafa7e2b2ac869e1f6c9545f03624f7",
+   "events": 51,
+   "start": "2026-12-22T04:44:53.578Z",
+   "end": "2026-12-22T04:55:41.227Z",
+   "active_seconds": 648,
+   "intervals": [
+    [
+     1797914693,
+     1797915341
+    ]
+   ],
+   "added": 535,
+   "removed": 0,
+   "tokens": {
+    "in": 201303,
+    "out": 12478
+   },
+   "models": {
+    "gpt-5.6-luna": 535
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T12-56-40-01a29c1b-d740-7c70-9b79-12d7c8a62e2e.jsonl",
+   "origin": "live",
+   "size": 6815689,
+   "sha256": "e8c685f27f5203c545286614ceacce86f17b9714aa0ff282b3c0ca0d09c892ac",
+   "events": 48,
+   "start": "2026-12-22T04:56:40.065Z",
+   "end": "2026-12-22T05:06:01.160Z",
+   "active_seconds": 561,
+   "intervals": [
+    [
+     1797915400,
+     1797915961
+    ]
+   ],
+   "added": 575,
+   "removed": 0,
+   "tokens": {
+    "in": 250412,
+    "out": 12000
+   },
+   "models": {
+    "gpt-5.6-luna": 575
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T12-56-40-01a29c1b-d9ce-7623-8757-14ef7321f187.jsonl",
+   "origin": "live",
+   "size": 5267307,
+   "sha256": "bfda4c0edea9e591852472c3a876648046a44f4107f206ccde013c6efc6de786",
+   "events": 66,
+   "start": "2026-12-22T04:56:40.698Z",
+   "end": "2026-12-22T05:08:59.028Z",
+   "active_seconds": 739,
+   "intervals": [
+    [
+     1797915400,
+     1797916139
+    ]
+   ],
+   "added": 499,
+   "removed": 0,
+   "tokens": {
+    "in": 255184,
+    "out": 11521
+   },
+   "models": {
+    "gpt-5.6-luna": 499
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T12-56-41-01a29c1b-dc20-7c41-a5d4-eb55f1f39b66.jsonl",
+   "origin": "live",
+   "size": 7696975,
+   "sha256": "b61903536bbe76389853d9f0a00ad904aa55bc01d193f9ef148b403a814cfb67",
+   "events": 95,
+   "start": "2026-12-22T04:56:41.293Z",
+   "end": "2026-12-22T05:09:45.926Z",
+   "active_seconds": 784,
+   "intervals": [
+    [
+     1797915401,
+     1797916185
+    ]
+   ],
+   "added": 578,
+   "removed": 0,
+   "tokens": {
+    "in": 463668,
+    "out": 20925
+   },
+   "models": {
+    "gpt-5.6-luna": 578
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-06-27-01a29c24-d009-7a12-89f2-28a22959025c.jsonl",
+   "origin": "live",
+   "size": 4960542,
+   "sha256": "2a5007cfc7414b7fdcd2798e08d981366fec7800e429a621196ae9bbef54813a",
+   "events": 55,
+   "start": "2026-12-22T05:06:28.056Z",
+   "end": "2026-12-22T05:13:43.074Z",
+   "active_seconds": 435,
+   "intervals": [
+    [
+     1797915988,
+     1797916423
+    ]
+   ],
+   "added": 520,
+   "removed": 0,
+   "tokens": {
+    "in": 194083,
+    "out": 12203
+   },
+   "models": {
+    "gpt-5.6-luna": 520
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-11-05-01a29c29-0e0b-7793-a49c-55695caf0f69.jsonl",
+   "origin": "live",
+   "size": 4050756,
+   "sha256": "7d7964a27ecb25e7ce7f61f26c61dbc976e8df50cb289bbafffad69ad844d8a9",
+   "events": 34,
+   "start": "2026-12-22T05:11:06.069Z",
+   "end": "2026-12-22T05:17:45.663Z",
+   "active_seconds": 399,
+   "intervals": [
+    [
+     1797916266,
+     1797916665
+    ]
+   ],
+   "added": 516,
+   "removed": 0,
+   "tokens": {
+    "in": 43353,
+    "out": 10063
+   },
+   "models": {
+    "gpt-5.6-luna": 516
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-11-06-01a29c29-1057-7df0-9ca7-bb537128c881.jsonl",
+   "origin": "live",
+   "size": 5859060,
+   "sha256": "3498882e51c6a5b7e780da931c4b01a34e5c64072bdbe047facd98e221c2456a",
+   "events": 75,
+   "start": "2026-12-22T05:11:06.627Z",
+   "end": "2026-12-22T05:20:56.237Z",
+   "active_seconds": 590,
+   "intervals": [
+    [
+     1797916266,
+     1797916856
+    ]
+   ],
+   "added": 506,
+   "removed": 0,
+   "tokens": {
+    "in": 305081,
+    "out": 14818
+   },
+   "models": {
+    "gpt-5.6-luna": 506
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-13-55-01a29c2b-a60a-71f0-b145-af46ddae8662.jsonl",
+   "origin": "live",
+   "size": 5464002,
+   "sha256": "851c943a2522d8b059d93e1175bc4e8b344c822cf7d8dcc490d281b940fcb370",
+   "events": 47,
+   "start": "2026-12-22T05:13:56.046Z",
+   "end": "2026-12-22T05:20:26.034Z",
+   "active_seconds": 390,
+   "intervals": [
+    [
+     1797916436,
+     1797916826
+    ]
+   ],
+   "added": 595,
+   "removed": 0,
+   "tokens": {
+    "in": 211290,
+    "out": 11851
+   },
+   "models": {
+    "gpt-5.6-luna": 595
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-13-56-01a29c2b-a887-7493-bb3d-5d78419fd4d8.jsonl",
+   "origin": "live",
+   "size": 4795118,
+   "sha256": "a0a6999bdd830ef801a0e224927078d5fac37468e617e58e7316d2e853a4fd55",
+   "events": 64,
+   "start": "2026-12-22T05:13:56.647Z",
+   "end": "2026-12-22T05:20:57.310Z",
+   "active_seconds": 421,
+   "intervals": [
+    [
+     1797916436,
+     1797916857
+    ]
+   ],
+   "added": 553,
+   "removed": 0,
+   "tokens": {
+    "in": 245725,
+    "out": 12931
+   },
+   "models": {
+    "gpt-5.6-luna": 553
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-18-12-01a29c2f-8f3f-7ac1-b332-28edff38261c.jsonl",
+   "origin": "live",
+   "size": 4573129,
+   "sha256": "a17e12ed3d390c16c8b444887f66a033f8b5a8749aaa527905dfb290b6ec2dff",
+   "events": 52,
+   "start": "2026-12-22T05:18:12.358Z",
+   "end": "2026-12-22T05:25:08.378Z",
+   "active_seconds": 416,
+   "intervals": [
+    [
+     1797916692,
+     1797917108
+    ]
+   ],
+   "added": 627,
+   "removed": 0,
+   "tokens": {
+    "in": 244844,
+    "out": 11279
+   },
+   "models": {
+    "gpt-5.6-luna": 627
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-21-24-01a29c32-7f45-7c80-8f66-4025e450da9e.jsonl",
+   "origin": "live",
+   "size": 5345912,
+   "sha256": "d605e0cb91dbb3e22b47c95fc26cb39d2c782d2e4b61b6ce88ae5a14f1797352",
+   "events": 41,
+   "start": "2026-12-22T05:21:24.889Z",
+   "end": "2026-12-22T05:28:18.814Z",
+   "active_seconds": 414,
+   "intervals": [
+    [
+     1797916884,
+     1797917298
+    ]
+   ],
+   "added": 555,
+   "removed": 0,
+   "tokens": {
+    "in": 151680,
+    "out": 12188
+   },
+   "models": {
+    "gpt-5.6-luna": 555
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-21-25-01a29c32-81f1-7401-a995-9579e1fda47d.jsonl",
+   "origin": "live",
+   "size": 4721416,
+   "sha256": "accb84a211b56d9b74be80621c371f9fb19bb82968a950812139379fe0627b06",
+   "events": 50,
+   "start": "2026-12-22T05:21:25.520Z",
+   "end": "2026-12-22T05:28:18.855Z",
+   "active_seconds": 413,
+   "intervals": [
+    [
+     1797916885,
+     1797917298
+    ]
+   ],
+   "added": 559,
+   "removed": 0,
+   "tokens": {
+    "in": 156797,
+    "out": 13673
+   },
+   "models": {
+    "gpt-5.6-luna": 559
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-21-26-01a29c32-843f-71c3-9af7-5f219408f22b.jsonl",
+   "origin": "live",
+   "size": 4775052,
+   "sha256": "cbe125f7ae0e5a41e3c9f2758f801b74c58a1052842983062e40522473957f30",
+   "events": 52,
+   "start": "2026-12-22T05:21:26.110Z",
+   "end": "2026-12-22T05:28:20.422Z",
+   "active_seconds": 414,
+   "intervals": [
+    [
+     1797916886,
+     1797917300
+    ]
+   ],
+   "added": 557,
+   "removed": 0,
+   "tokens": {
+    "in": 148286,
+    "out": 13958
+   },
+   "models": {
+    "gpt-5.6-luna": 557
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-25-22-01a29c36-1e28-7e20-98ed-c3b593c4ffb4.jsonl",
+   "origin": "live",
+   "size": 5624399,
+   "sha256": "d49420f766a2b66ec340cd9e36fa312e4bf81cbbb8c8079a201fb546e1aff408",
+   "events": 53,
+   "start": "2026-12-22T05:25:22.270Z",
+   "end": "2026-12-22T05:34:18.743Z",
+   "active_seconds": 536,
+   "intervals": [
+    [
+     1797917122,
+     1797917658
+    ]
+   ],
+   "added": 535,
+   "removed": 0,
+   "tokens": {
+    "in": 93754,
+    "out": 15427
+   },
+   "models": {
+    "gpt-5.6-luna": 535
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-28-29-01a29c38-fc0f-77a1-aa67-814a2baac9e0.jsonl",
+   "origin": "live",
+   "size": 5344051,
+   "sha256": "b5adac80c9ffa49c0b146976b225b888ae4b410a9e3397ad11e1994ce1dcb522",
+   "events": 29,
+   "start": "2026-12-22T05:28:30.062Z",
+   "end": "2026-12-22T05:34:19.335Z",
+   "active_seconds": 349,
+   "intervals": [
+    [
+     1797917310,
+     1797917659
+    ]
+   ],
+   "added": 534,
+   "removed": 0,
+   "tokens": {
+    "in": 96017,
+    "out": 9499
+   },
+   "models": {
+    "gpt-5.6-luna": 534
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-28-30-01a29c38-feac-72f1-ae8e-78232646e934.jsonl",
+   "origin": "live",
+   "size": 5503372,
+   "sha256": "51cf400217e3ed26ea11bc63ce31f38299ad7db59c6ec9371e913cbae805d7ae",
+   "events": 66,
+   "start": "2026-12-22T05:28:30.670Z",
+   "end": "2026-12-22T05:37:51.328Z",
+   "active_seconds": 561,
+   "intervals": [
+    [
+     1797917310,
+     1797917871
+    ]
+   ],
+   "added": 537,
+   "removed": 0,
+   "tokens": {
+    "in": 269270,
+    "out": 14305
+   },
+   "models": {
+    "gpt-5.6-luna": 537
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-28-31-01a29c39-0109-7b62-96c4-f61789e36223.jsonl",
+   "origin": "live",
+   "size": 5211790,
+   "sha256": "fd093c15a77060502aa77f8cf47712ec0ff4132910163030660d0df4a28ebb15",
+   "events": 38,
+   "start": "2026-12-22T05:28:31.273Z",
+   "end": "2026-12-22T05:34:03.698Z",
+   "active_seconds": 332,
+   "intervals": [
+    [
+     1797917311,
+     1797917643
+    ]
+   ],
+   "added": 574,
+   "removed": 0,
+   "tokens": {
+    "in": 149324,
+    "out": 9687
+   },
+   "models": {
+    "gpt-5.6-luna": 574
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-35-14-01a29c3f-27bd-7c01-98c6-161174d38528.jsonl",
+   "origin": "live",
+   "size": 4590339,
+   "sha256": "6a0c23b6a00342a9489025e090ddfb3e07927016cfc37fb17237a05f3ba2ad23",
+   "events": 57,
+   "start": "2026-12-22T05:35:14.442Z",
+   "end": "2026-12-22T05:41:55.661Z",
+   "active_seconds": 401,
+   "intervals": [
+    [
+     1797917714,
+     1797918115
+    ]
+   ],
+   "added": 584,
+   "removed": 0,
+   "tokens": {
+    "in": 203984,
+    "out": 13211
+   },
+   "models": {
+    "gpt-5.6-luna": 584
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-35-15-01a29c3f-2a3d-7273-9dd0-2273568c9ae3.jsonl",
+   "origin": "live",
+   "size": 5511032,
+   "sha256": "75a2ab0b51fc57ef9eed247e8a933a21dcd3dddd3a02abdcaa077b73b0a52cfa",
+   "events": 48,
+   "start": "2026-12-22T05:35:15.037Z",
+   "end": "2026-12-22T05:41:56.185Z",
+   "active_seconds": 401,
+   "intervals": [
+    [
+     1797917715,
+     1797918116
+    ]
+   ],
+   "added": 552,
+   "removed": 0,
+   "tokens": {
+    "in": 147895,
+    "out": 11997
+   },
+   "models": {
+    "gpt-5.6-luna": 552
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-35-15-01a29c3f-2c60-7e50-a005-c34c8ddb29e3.jsonl",
+   "origin": "live",
+   "size": 5050828,
+   "sha256": "54289a3282059acec580b7975c046fcb6c16ba7bbc59126952a59012c30d7135",
+   "events": 72,
+   "start": "2026-12-22T05:35:15.584Z",
+   "end": "2026-12-22T05:46:51.288Z",
+   "active_seconds": 696,
+   "intervals": [
+    [
+     1797917715,
+     1797918411
+    ]
+   ],
+   "added": 561,
+   "removed": 0,
+   "tokens": {
+    "in": 431978,
+    "out": 18056
+   },
+   "models": {
+    "gpt-5.6-luna": 561
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-38-45-01a29c42-5f49-7751-892f-c24df9d2e706.jsonl",
+   "origin": "live",
+   "size": 4643904,
+   "sha256": "796f7336523366090f587408e3bc5b2a7bfd63a827a351e67a2df3ee81ce877a",
+   "events": 112,
+   "start": "2026-12-22T05:38:45.260Z",
+   "end": "2026-12-22T05:54:37.216Z",
+   "active_seconds": 952,
+   "intervals": [
+    [
+     1797917925,
+     1797918877
+    ]
+   ],
+   "added": 605,
+   "removed": 77,
+   "tokens": {
+    "in": 847546,
+    "out": 18564
+   },
+   "models": {
+    "gpt-5.6-luna": 605
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-42-20-01a29c45-a813-7163-a845-01ed309f6a39.jsonl",
+   "origin": "live",
+   "size": 4454983,
+   "sha256": "a28ffb50de71d24116515e797f8dba6887752d585ca0f5e15d754f42cc945f94",
+   "events": 43,
+   "start": "2026-12-22T05:42:20.499Z",
+   "end": "2026-12-22T05:46:51.860Z",
+   "active_seconds": 271,
+   "intervals": [
+    [
+     1797918140,
+     1797918411
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 91432,
+    "out": 4437
+   },
+   "models": {}
+  },
+  {
+   "file": "rollout-2026-12-22T13-42-21-01a29c45-aa79-7720-8bac-df63da41a6c2.jsonl",
+   "origin": "live",
+   "size": 5296663,
+   "sha256": "8ec1f9d17e23a393122a34f8851ae16fa13d1a2bab13b53751fd906c0ec38763",
+   "events": 70,
+   "start": "2026-12-22T05:42:21.080Z",
+   "end": "2026-12-22T05:50:35.762Z",
+   "active_seconds": 494,
+   "intervals": [
+    [
+     1797918141,
+     1797918635
+    ]
+   ],
+   "added": 545,
+   "removed": 0,
+   "tokens": {
+    "in": 373338,
+    "out": 11325
+   },
+   "models": {
+    "gpt-5.6-luna": 545
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-47-03-01a29c49-fa2f-78a3-a5de-8d90ace15f68.jsonl",
+   "origin": "live",
+   "size": 5213182,
+   "sha256": "a2128adcea2b792ad22ab904d6559196a00f4616ec2f26cd0302b54f1ba5b7fa",
+   "events": 33,
+   "start": "2026-12-22T05:47:03.672Z",
+   "end": "2026-12-22T05:53:11.391Z",
+   "active_seconds": 368,
+   "intervals": [
+    [
+     1797918423,
+     1797918791
+    ]
+   ],
+   "added": 570,
+   "removed": 5,
+   "tokens": {
+    "in": 148125,
+    "out": 12979
+   },
+   "models": {
+    "gpt-5.6-luna": 570
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-47-04-01a29c49-fc99-7033-b684-0944f16541e7.jsonl",
+   "origin": "live",
+   "size": 4442010,
+   "sha256": "e08d22eca8a48ce4cb7b63b6f98c263a181e31c7264b1fa3723721307271a683",
+   "events": 48,
+   "start": "2026-12-22T05:47:04.250Z",
+   "end": "2026-12-22T05:53:10.168Z",
+   "active_seconds": 366,
+   "intervals": [
+    [
+     1797918424,
+     1797918790
+    ]
+   ],
+   "added": 492,
+   "removed": 0,
+   "tokens": {
+    "in": 204449,
+    "out": 11785
+   },
+   "models": {
+    "gpt-5.6-luna": 492
+   }
+  },
+  {
+   "file": "rollout-2026-12-22T13-52-27-01a29c4e-e9b7-7843-a97f-95b3f7f42ef0.jsonl",
+   "origin": "live",
+   "size": 5896508,
+   "sha256": "2da8db8b66c1d0238854dda54ef3f5cd34f7d14c6f527df3cde748dab19d2950",
+   "events": 13,
+   "start": "2026-12-22T05:52:27.138Z",
+   "end": "2026-12-22T05:54:56.148Z",
+   "active_seconds": 149,
+   "intervals": [
+    [
+     1797918747,
+     1797918896
+    ]
+   ],
+   "added": 0,
+   "removed": 0,
+   "tokens": {
+    "in": 0,
+    "out": 0
+   },
+   "models": {}
   }
  ],
  "totals": {
-  "sessions": 1244,
-  "active_seconds": 5766790,
-  "added": 848514,
-  "removed": 77923,
-  "tokens_in": 20163082869,
-  "tokens_out": 76094661
+  "sessions": 1288,
+  "active_seconds": 5801926,
+  "added": 867124,
+  "removed": 78057,
+  "tokens_in": 20201788984,
+  "tokens_out": 76699096
  }
 }

@@ -833,24 +833,31 @@
   "tokens_out": 2700
  },
  "2026-12-03": {
-  "sessions": 1,
-  "active_seconds": 117,
+  "sessions": 2,
+  "active_seconds": 234,
   "added": 0,
   "tokens_in": 0,
   "tokens_out": 0
  },
  "2026-12-07": {
-  "sessions": 1,
-  "active_seconds": 71,
+  "sessions": 2,
+  "active_seconds": 142,
   "added": 0,
   "tokens_in": 0,
   "tokens_out": 0
  },
  "2026-12-13": {
-  "sessions": 1,
-  "active_seconds": 17,
+  "sessions": 2,
+  "active_seconds": 34,
   "added": 0,
   "tokens_in": 0,
   "tokens_out": 0
+ },
+ "2026-12-22": {
+  "sessions": 41,
+  "active_seconds": 34931,
+  "added": 18610,
+  "tokens_in": 38706115,
+  "tokens_out": 604435
  }
 }
