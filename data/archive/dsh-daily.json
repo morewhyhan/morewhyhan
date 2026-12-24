@@ -148,5 +148,11 @@
   "active_seconds": 16919,
   "tokens_in": 4140068,
   "tokens_out": 2401706
+ },
+ "2026-12-24": {
+  "sessions": 2,
+  "active_seconds": 861,
+  "tokens_in": 40585,
+  "tokens_out": 23333
  }
 }
