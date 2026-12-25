@@ -859,5 +859,12 @@
   "added": 18610,
   "tokens_in": 38706115,
   "tokens_out": 604435
+ },
+ "2026-12-25": {
+  "sessions": 1,
+  "active_seconds": 211,
+  "added": 0,
+  "tokens_in": 0,
+  "tokens_out": 0
  }
 }
