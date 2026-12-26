@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:30:40.921948+00:00",
+  "generated_at": "2026-12-26T15:30:35.817928+00:00",
   "sessions": 337,
   "prompts": 12211,
   "tokens": {
@@ -7,6 +7,6 @@
     "out": 42922497
   },
   "active_seconds": 612069,
-  "week_active_seconds": 62263,
+  "week_active_seconds": 61519,
   "models": {}
 }

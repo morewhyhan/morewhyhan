@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T15:30:40.921948+00:00",
+  "generated_at": "2026-12-26T15:30:35.817928+00:00",
   "all": {
-    "sessions": 1288,
+    "sessions": 1289,
     "prompts": 0,
     "avg_prompt_chars": 0,
     "added": 867124,
@@ -28,7 +28,7 @@
       "in": 20201788984,
       "out": 76699096
     },
-    "active_seconds": 3925708
+    "active_seconds": 3925919
   },
   "week": {
     "sessions": 0,
@@ -41,6 +41,6 @@
       "in": 0,
       "out": 0
     },
-    "active_seconds": 11541
+    "active_seconds": 11752
   }
 }
