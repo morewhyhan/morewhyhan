@@ -22,22 +22,17 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    15 hrs 36 mins      █████████████████████░░░░   82.60 % 
-Markdown                 3 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
-CSV                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+Other                    11 hrs 44 mins      █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Deepseek                 15 hrs 36 mins      █████████████████████░░░░   82.60 % 
-Codex Vscode             3 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.40 % 
+Deepseek                 11 hrs 44 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-ft_userdata              11 hrs 36 mins      ███████████████░░░░░░░░░░   61.46 % 
-专升本专业课研究         3 hrs 52 mins       █████░░░░░░░░░░░░░░░░░░░░   20.49 % 
-c-pdf-ai-markdown-ocr-pdf3 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.40 % 
-whitepaper-english       7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+ft_userdata              11 hrs 36 mins      █████████████████████████   98.96 % 
+whitepaper-english       7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
 
 💻 Operating System: 
-Windows                  18 hrs 53 mins      █████████████████████████   100.00 % 
+Windows                  11 hrs 44 mins      █████████████████████████   100.00 % 
 ```
 
 🏆 **AI Coding All Time** 
@@ -81,7 +76,7 @@ PowerShell               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 28/12/2026 15:31:49 UTC
+ Last Updated on 29/12/2026 02:01:45 UTC
 <!--END_SECTION:waka-->
 
 <picture>
